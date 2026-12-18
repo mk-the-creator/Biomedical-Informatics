@@ -1,0 +1,2 @@
+# Biomedical-Informatics
+Biomedical informatics demo app which can predict whether a patient has diabetes on streamlit. It uses multiple parameters such as blood pressure, skin thickness etc to predict the disease.
